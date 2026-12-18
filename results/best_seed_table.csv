@@ -1,0 +1,6 @@
+target,method,seed,docked,glide,cone,fuel,time
+still,PPO,0,100.0,97.9,1.0,59.0,2.0
+still,PPO + CaT,1,95.0,43.5,11.7,24.8,10.8
+still,PPO + SCoCaT,2,100.0,29.7,0.8,14.1,22.0
+tumbling,PPO + CaT,1,92.0,49.2,15.1,27.6,9.8
+tumbling,PPO + SCoCaT,1,99.0,30.0,7.2,32.4,12.5

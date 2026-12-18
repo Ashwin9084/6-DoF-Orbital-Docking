@@ -1,0 +1,140 @@
+target,scenario,family,outcome
+still,camera-grade pose (SPNv2 lightbox),LQR balanced + PD,"out of bounds 6, crash 4"
+still,camera-grade pose (SPNv2 lightbox),PPO,"out of bounds 5, crash 5"
+still,camera-grade pose (SPNv2 lightbox),PPO + CaT,"out of bounds 17, crash 13"
+still,camera-grade pose (SPNv2 lightbox),PPO + SCoCaT,"out of bounds 21, crash 9"
+still,camera-grade pose (SPNv2 lightbox),glide tracker + PD,"out of bounds 6, crash 4"
+still,camera-grade pose (SPNv2 sunlamp),LQR balanced + PD,"out of bounds 6, crash 4"
+still,camera-grade pose (SPNv2 sunlamp),PPO,"out of bounds 7, crash 3"
+still,camera-grade pose (SPNv2 sunlamp),PPO + CaT,"out of bounds 18, crash 12"
+still,camera-grade pose (SPNv2 sunlamp),PPO + SCoCaT,"out of bounds 20, crash 10"
+still,camera-grade pose (SPNv2 sunlamp),glide tracker + PD,"out of bounds 6, crash 4"
+still,centre of mass off by 2 cm,LQR balanced + PD,docked 10
+still,centre of mass off by 2 cm,PPO,docked 10
+still,centre of mass off by 2 cm,PPO + CaT,"docked 27, crash 3"
+still,centre of mass off by 2 cm,PPO + SCoCaT,docked 30
+still,centre of mass off by 2 cm,glide tracker + PD,docked 10
+still,chaser inertia +20%,LQR balanced + PD,docked 10
+still,chaser inertia +20%,PPO,docked 10
+still,chaser inertia +20%,PPO + CaT,"docked 27, crash 3"
+still,chaser inertia +20%,PPO + SCoCaT,docked 30
+still,chaser inertia +20%,glide tracker + PD,docked 10
+still,"nav noise 5 cm, 2 mm/s, 1 deg",LQR balanced + PD,docked 10
+still,"nav noise 5 cm, 2 mm/s, 1 deg",PPO,"docked 8, crash 2"
+still,"nav noise 5 cm, 2 mm/s, 1 deg",PPO + CaT,"docked 20, crash 10"
+still,"nav noise 5 cm, 2 mm/s, 1 deg",PPO + SCoCaT,"crash 16, docked 14"
+still,"nav noise 5 cm, 2 mm/s, 1 deg",glide tracker + PD,docked 10
+still,none,LQR balanced + PD,docked 10
+still,none,PPO,docked 10
+still,none,PPO + CaT,"docked 27, crash 3"
+still,none,PPO + SCoCaT,docked 30
+still,none,glide tracker + PD,docked 10
+still,reaction wheels -20%,LQR balanced + PD,docked 10
+still,reaction wheels -20%,PPO,docked 10
+still,reaction wheels -20%,PPO + CaT,"docked 27, crash 3"
+still,reaction wheels -20%,PPO + SCoCaT,docked 30
+still,reaction wheels -20%,glide tracker + PD,docked 10
+still,start 170-180 deg off axis (behind the target),LQR balanced + PD,crash 10
+still,start 170-180 deg off axis (behind the target),PPO,timeout 10
+still,start 170-180 deg off axis (behind the target),PPO + CaT,out of bounds 30
+still,start 170-180 deg off axis (behind the target),PPO + SCoCaT,out of bounds 30
+still,start 170-180 deg off axis (behind the target),glide tracker + PD,timeout 10
+still,start 30-45 m (trained on 10-30 m),LQR balanced + PD,docked 10
+still,start 30-45 m (trained on 10-30 m),PPO,docked 10
+still,start 30-45 m (trained on 10-30 m),PPO + CaT,"docked 27, crash 3"
+still,start 30-45 m (trained on 10-30 m),PPO + SCoCaT,"docked 16, timeout 14"
+still,start 30-45 m (trained on 10-30 m),glide tracker + PD,docked 10
+still,start 45-60 deg off axis (trained within 30),LQR balanced + PD,docked 10
+still,start 45-60 deg off axis (trained within 30),PPO,"crash 8, docked 1, timeout 1"
+still,start 45-60 deg off axis (trained within 30),PPO + CaT,"out of bounds 27, crash 3"
+still,start 45-60 deg off axis (trained within 30),PPO + SCoCaT,"docked 22, out of bounds 4, crash 4"
+still,start 45-60 deg off axis (trained within 30),glide tracker + PD,docked 10
+still,start 85-95 deg off axis (beside the target),LQR balanced + PD,crash 10
+still,start 85-95 deg off axis (beside the target),PPO,timeout 10
+still,start 85-95 deg off axis (beside the target),PPO + CaT,out of bounds 30
+still,start 85-95 deg off axis (beside the target),PPO + SCoCaT,"out of bounds 28, docked 2"
+still,start 85-95 deg off axis (beside the target),glide tracker + PD,"crash 9, docked 1"
+still,thrust +10%,LQR balanced + PD,docked 10
+still,thrust +10%,PPO,docked 10
+still,thrust +10%,PPO + CaT,"docked 27, crash 3"
+still,thrust +10%,PPO + SCoCaT,docked 30
+still,thrust +10%,glide tracker + PD,docked 10
+still,thrust -20%,LQR balanced + PD,docked 10
+still,thrust -20%,PPO,docked 10
+still,thrust -20%,PPO + CaT,"docked 27, crash 3"
+still,thrust -20%,PPO + SCoCaT,docked 30
+still,thrust -20%,glide tracker + PD,docked 10
+still,thrust misaligned 5 deg,LQR balanced + PD,docked 10
+still,thrust misaligned 5 deg,PPO,docked 10
+still,thrust misaligned 5 deg,PPO + CaT,"docked 27, crash 3"
+still,thrust misaligned 5 deg,PPO + SCoCaT,docked 30
+still,thrust misaligned 5 deg,glide tracker + PD,docked 10
+still,thrusters fail on 10% of steps,LQR balanced + PD,docked 10
+still,thrusters fail on 10% of steps,PPO,docked 10
+still,thrusters fail on 10% of steps,PPO + CaT,"docked 27, crash 3"
+still,thrusters fail on 10% of steps,PPO + SCoCaT,docked 30
+still,thrusters fail on 10% of steps,glide tracker + PD,docked 10
+tumbling,camera-grade pose (SPNv2 lightbox),LQR balanced + PD,"out of bounds 8, crash 2"
+tumbling,camera-grade pose (SPNv2 lightbox),PPO + CaT,"out of bounds 18, crash 12"
+tumbling,camera-grade pose (SPNv2 lightbox),PPO + SCoCaT,"out of bounds 14, crash 6"
+tumbling,camera-grade pose (SPNv2 lightbox),glide tracker + PD,"out of bounds 8, crash 2"
+tumbling,camera-grade pose (SPNv2 sunlamp),LQR balanced + PD,"out of bounds 9, crash 1"
+tumbling,camera-grade pose (SPNv2 sunlamp),PPO + CaT,"out of bounds 25, crash 5"
+tumbling,camera-grade pose (SPNv2 sunlamp),PPO + SCoCaT,"out of bounds 13, crash 7"
+tumbling,camera-grade pose (SPNv2 sunlamp),glide tracker + PD,"out of bounds 9, crash 1"
+tumbling,centre of mass off by 2 cm,LQR balanced + PD,docked 10
+tumbling,centre of mass off by 2 cm,PPO + CaT,"docked 26, crash 4"
+tumbling,centre of mass off by 2 cm,PPO + SCoCaT,docked 20
+tumbling,centre of mass off by 2 cm,glide tracker + PD,docked 10
+tumbling,chaser inertia +20%,LQR balanced + PD,docked 10
+tumbling,chaser inertia +20%,PPO + CaT,"docked 26, crash 4"
+tumbling,chaser inertia +20%,PPO + SCoCaT,docked 20
+tumbling,chaser inertia +20%,glide tracker + PD,docked 10
+tumbling,"nav noise 5 cm, 2 mm/s, 1 deg",LQR balanced + PD,docked 10
+tumbling,"nav noise 5 cm, 2 mm/s, 1 deg",PPO + CaT,"docked 21, crash 7, timeout 2"
+tumbling,"nav noise 5 cm, 2 mm/s, 1 deg",PPO + SCoCaT,"docked 14, crash 6"
+tumbling,"nav noise 5 cm, 2 mm/s, 1 deg",glide tracker + PD,docked 10
+tumbling,none,LQR balanced + PD,docked 10
+tumbling,none,PPO + CaT,"docked 26, crash 4"
+tumbling,none,PPO + SCoCaT,docked 20
+tumbling,none,glide tracker + PD,docked 10
+tumbling,reaction wheels -20%,LQR balanced + PD,docked 10
+tumbling,reaction wheels -20%,PPO + CaT,"docked 26, crash 4"
+tumbling,reaction wheels -20%,PPO + SCoCaT,docked 20
+tumbling,reaction wheels -20%,glide tracker + PD,docked 10
+tumbling,start 170-180 deg off axis (behind the target),LQR balanced + PD,crash 10
+tumbling,start 170-180 deg off axis (behind the target),PPO + CaT,"out of bounds 20, timeout 10"
+tumbling,start 170-180 deg off axis (behind the target),PPO + SCoCaT,out of bounds 20
+tumbling,start 170-180 deg off axis (behind the target),glide tracker + PD,timeout 10
+tumbling,start 30-45 m (trained on 10-30 m),LQR balanced + PD,docked 10
+tumbling,start 30-45 m (trained on 10-30 m),PPO + CaT,"docked 26, crash 4"
+tumbling,start 30-45 m (trained on 10-30 m),PPO + SCoCaT,docked 20
+tumbling,start 30-45 m (trained on 10-30 m),glide tracker + PD,docked 10
+tumbling,start 45-60 deg off axis (trained within 30),LQR balanced + PD,"docked 8, crash 2"
+tumbling,start 45-60 deg off axis (trained within 30),PPO + CaT,timeout 30
+tumbling,start 45-60 deg off axis (trained within 30),PPO + SCoCaT,"out of bounds 16, crash 4"
+tumbling,start 45-60 deg off axis (trained within 30),glide tracker + PD,docked 10
+tumbling,start 85-95 deg off axis (beside the target),LQR balanced + PD,crash 10
+tumbling,start 85-95 deg off axis (beside the target),PPO + CaT,"timeout 23, out of bounds 7"
+tumbling,start 85-95 deg off axis (beside the target),PPO + SCoCaT,out of bounds 20
+tumbling,start 85-95 deg off axis (beside the target),glide tracker + PD,"crash 9, timeout 1"
+tumbling,target spins 1.5x faster than trained,LQR balanced + PD,docked 10
+tumbling,target spins 1.5x faster than trained,PPO + CaT,"docked 27, crash 3"
+tumbling,target spins 1.5x faster than trained,PPO + SCoCaT,docked 20
+tumbling,target spins 1.5x faster than trained,glide tracker + PD,docked 10
+tumbling,thrust +10%,LQR balanced + PD,docked 10
+tumbling,thrust +10%,PPO + CaT,"docked 26, crash 4"
+tumbling,thrust +10%,PPO + SCoCaT,docked 20
+tumbling,thrust +10%,glide tracker + PD,docked 10
+tumbling,thrust -20%,LQR balanced + PD,docked 10
+tumbling,thrust -20%,PPO + CaT,"docked 26, crash 4"
+tumbling,thrust -20%,PPO + SCoCaT,docked 20
+tumbling,thrust -20%,glide tracker + PD,docked 10
+tumbling,thrust misaligned 5 deg,LQR balanced + PD,docked 10
+tumbling,thrust misaligned 5 deg,PPO + CaT,"docked 26, crash 4"
+tumbling,thrust misaligned 5 deg,PPO + SCoCaT,docked 20
+tumbling,thrust misaligned 5 deg,glide tracker + PD,docked 10
+tumbling,thrusters fail on 10% of steps,LQR balanced + PD,docked 10
+tumbling,thrusters fail on 10% of steps,PPO + CaT,"docked 26, crash 4"
+tumbling,thrusters fail on 10% of steps,PPO + SCoCaT,docked 20
+tumbling,thrusters fail on 10% of steps,glide tracker + PD,docked 10

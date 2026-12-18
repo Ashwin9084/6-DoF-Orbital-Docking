@@ -1,0 +1,32 @@
+target,scenario,PPO,PPO + CaT,PPO + SCoCaT,LQR balanced + PD,glide tracker + PD
+still,camera-grade pose (SPNv2 lightbox),0.0,0.0,0.0,0.0,0.0
+still,camera-grade pose (SPNv2 sunlamp),0.0,0.0,0.0,0.0,0.0
+still,centre of mass off by 2 cm,100.0,90.0,100.0,100.0,100.0
+still,chaser inertia +20%,100.0,90.0,100.0,100.0,100.0
+still,"nav noise 5 cm, 2 mm/s, 1 deg",80.0,67.0,47.0,100.0,100.0
+still,none,100.0,90.0,100.0,100.0,100.0
+still,reaction wheels -20%,100.0,90.0,100.0,100.0,100.0
+still,start 170-180 deg off axis (behind the target),0.0,0.0,0.0,0.0,0.0
+still,start 30-45 m (trained on 10-30 m),100.0,90.0,53.0,100.0,100.0
+still,start 45-60 deg off axis (trained within 30),10.0,0.0,73.0,100.0,100.0
+still,start 85-95 deg off axis (beside the target),0.0,0.0,7.0,0.0,10.0
+still,thrust +10%,100.0,90.0,100.0,100.0,100.0
+still,thrust -20%,100.0,90.0,100.0,100.0,100.0
+still,thrust misaligned 5 deg,100.0,90.0,100.0,100.0,100.0
+still,thrusters fail on 10% of steps,100.0,90.0,100.0,100.0,100.0
+tumbling,camera-grade pose (SPNv2 lightbox),,0.0,0.0,0.0,0.0
+tumbling,camera-grade pose (SPNv2 sunlamp),,0.0,0.0,0.0,0.0
+tumbling,centre of mass off by 2 cm,,87.0,100.0,100.0,100.0
+tumbling,chaser inertia +20%,,87.0,100.0,100.0,100.0
+tumbling,"nav noise 5 cm, 2 mm/s, 1 deg",,70.0,70.0,100.0,100.0
+tumbling,none,,87.0,100.0,100.0,100.0
+tumbling,reaction wheels -20%,,87.0,100.0,100.0,100.0
+tumbling,start 170-180 deg off axis (behind the target),,0.0,0.0,0.0,0.0
+tumbling,start 30-45 m (trained on 10-30 m),,87.0,100.0,100.0,100.0
+tumbling,start 45-60 deg off axis (trained within 30),,0.0,0.0,80.0,100.0
+tumbling,start 85-95 deg off axis (beside the target),,0.0,0.0,0.0,0.0
+tumbling,target spins 1.5x faster than trained,,90.0,100.0,100.0,100.0
+tumbling,thrust +10%,,87.0,100.0,100.0,100.0
+tumbling,thrust -20%,,87.0,100.0,100.0,100.0
+tumbling,thrust misaligned 5 deg,,87.0,100.0,100.0,100.0
+tumbling,thrusters fail on 10% of steps,,87.0,100.0,100.0,100.0
